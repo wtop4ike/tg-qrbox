@@ -1,5 +1,7 @@
 # tg-qrbox
 
+<p align="center"><a href="./LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue?style=flat&amp;logo=github" alt="License: MIT"></a></p>
+
 A Telegram bot that turns text and links into QR codes and reads codes from photos and files. Replies in English or Russian based on your Telegram language.
 
 ## Features
